@@ -1,6 +1,6 @@
 {
   "schema": "fastmcp-conformance/1",
-  "generated_at": "2026-12-24T00:43:37+00:00",
+  "generated_at": "2026-12-24T19:14:26+00:00",
   "source_commit": "cbd0fbe9544985c55282c279ed64cd4fdae57789",
   "reference": "python",
   "groups": {
@@ -75,14 +75,14 @@
     },
     {
       "server": "typescript",
-      "client": "python",
+      "client": "typescript",
       "passed": 49,
       "total": 49,
       "problems": {}
     },
     {
       "server": "typescript",
-      "client": "typescript",
+      "client": "python",
       "passed": 49,
       "total": 49,
       "problems": {}
