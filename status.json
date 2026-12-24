@@ -1,7 +1,7 @@
 {
   "schema": "fastmcp-maintenance/1",
   "publisher": "fastmcp-actions",
-  "as_of": "2026-12-24T00:56:06Z",
+  "as_of": "2026-12-24T05:01:40Z",
   "automations": [
     {
       "id": "issue-link-gate",
@@ -14,8 +14,8 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/require-issue-link.yml",
       "window": "7d",
       "counts": {
-        "passed": 292,
-        "blocked": 57
+        "passed": 297,
+        "blocked": 58
       },
       "daily": [
         {
@@ -56,9 +56,9 @@
         },
         {
           "day": "2026-12-24",
-          "succeeded": 3,
+          "succeeded": 8,
           "failed": 0,
-          "blocked": 0
+          "blocked": 1
         }
       ]
     },
@@ -73,7 +73,7 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/approve-contributor-ci.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 289,
+        "succeeded": 297,
         "failed": 1
       },
       "daily": [
@@ -115,7 +115,7 @@
         },
         {
           "day": "2026-12-24",
-          "succeeded": 2,
+          "succeeded": 10,
           "failed": 0,
           "blocked": 0
         }
@@ -132,7 +132,7 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/label-pr-type.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 363,
+        "succeeded": 380,
         "failed": 2
       },
       "daily": [
@@ -174,7 +174,7 @@
         },
         {
           "day": "2026-12-24",
-          "succeeded": 4,
+          "succeeded": 21,
           "failed": 0,
           "blocked": 0
         }
@@ -187,11 +187,11 @@
       "cadence": "on each new issue",
       "runs_on": "github-actions",
       "state": "ok",
-      "last_ok_day": "2026-12-23",
+      "last_ok_day": "2026-12-24",
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/label-issue-type.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 70,
+        "succeeded": 71,
         "failed": 0
       },
       "daily": [
@@ -233,7 +233,7 @@
         },
         {
           "day": "2026-12-24",
-          "succeeded": 0,
+          "succeeded": 1,
           "failed": 0,
           "blocked": 0
         }
@@ -304,13 +304,13 @@
       "what": "`/tidy` on a PR hides resolved review threads",
       "cadence": "on a maintainer's comment",
       "runs_on": "github-actions",
-      "state": "ok",
+      "state": "degraded",
       "last_ok_day": "2026-12-23",
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/minimize-resolved-reviews.yml",
       "window": "7d",
       "counts": {
         "succeeded": 209,
-        "failed": 22
+        "failed": 24
       },
       "daily": [
         {
@@ -352,7 +352,7 @@
         {
           "day": "2026-12-24",
           "succeeded": 0,
-          "failed": 0,
+          "failed": 2,
           "blocked": 0
         }
       ]
@@ -369,7 +369,7 @@
       "window": "7d",
       "counts": {
         "succeeded": 0,
-        "failed": 6
+        "failed": 7
       },
       "daily": [
         {
@@ -411,7 +411,7 @@
         {
           "day": "2026-12-24",
           "succeeded": 0,
-          "failed": 0,
+          "failed": 1,
           "blocked": 0
         }
       ]
@@ -582,12 +582,12 @@
   "attention": {
     "schema": "fastmcp-attention/1",
     "repo": "PrefectHQ/fastmcp",
-    "as_of": "2026-12-24T00:54:50.125930+00:00",
+    "as_of": "2026-12-24T05:00:34.993417+00:00",
     "profile": "public-issue-signals",
     "judge": "jev",
     "assessment_model": "jev:jev-latest",
     "judged": 96,
-    "examined": 102,
+    "examined": 103,
     "has_more": false,
     "selection": "newest open issues",
     "items": [
@@ -6748,7 +6748,7 @@
         "number": 7394,
         "title": "Upgrade checks failing on main branch",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7394",
-        "updated_at": "2026-12-23T02:10:25+00:00",
+        "updated_at": "2026-12-24T02:11:00+00:00",
         "score": 5.08,
         "kind": "bug",
         "judged": true,
@@ -8267,12 +8267,12 @@
         "number": 7740,
         "title": "fastmcp install claude-code fails when the server name has a space or dot",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7740",
-        "updated_at": "2026-12-23T22:43:58+00:00",
+        "updated_at": "2026-12-24T00:57:31+00:00",
         "score": 0.33,
         "kind": "unclassified",
         "judged": false,
         "assessment": null,
-        "input_digest": "509baafd0090d04920efb9a7ddd185156a84a2559b69383bc3919b22df7ea434",
+        "input_digest": "b700d1c769abfb39e136fa4eaf076fd572483ef3351eb282eceb0380b949e47c",
         "reasons": [
           {
             "signal": "handled",
@@ -8452,6 +8452,34 @@
         "maintainer_replied": true,
         "assigned": true,
         "linked_prs": []
+      },
+      {
+        "number": 7749,
+        "title": "OpenAPI tools reject a second JSON response format for the same status",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7749",
+        "updated_at": "2026-12-24T03:54:55+00:00",
+        "score": -0.06,
+        "kind": "unclassified",
+        "judged": false,
+        "assessment": null,
+        "input_digest": "ec0adf945b7f06a22e9141382d4f989d67382e8346d8d80f2403693189f78526",
+        "reasons": [
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.44
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7750
+        ]
       },
       {
         "number": 7650,
