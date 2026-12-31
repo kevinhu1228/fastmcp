@@ -1,7 +1,7 @@
 {
  "schema": "fastmcp-pbt-coverage/1",
- "generated_at": "2026-12-30T20:47:09+00:00",
- "source_commit": "18abde503041e3f2b3ae4d92291eb591efab12d5",
+ "generated_at": "2026-12-31T03:06:12+00:00",
+ "source_commit": "cedcd6effac98bfe8e821179d5e1271d27380ef8",
  "suite": {
   "status": "passed",
   "pytest_exit_code": 0,
@@ -1967,7 +1967,7 @@
    "module": "fastmcp.server.auth.auth",
    "path": "fastmcp_slim/fastmcp/server/auth/auth.py",
    "public": true,
-   "statements": 365,
+   "statements": 369,
    "hit": 24,
    "functions": 42,
    "functions_hit": 4,
@@ -1993,7 +1993,7 @@
     {
      "name": "RemoteAuthProvider",
      "kind": "class",
-     "statements": 63,
+     "statements": 67,
      "hit": 0
     }
    ],
