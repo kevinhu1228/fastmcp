@@ -1,7 +1,7 @@
 {
  "schema": "fastmcp-pbt-coverage/1",
- "generated_at": "2026-12-31T20:23:36+00:00",
- "source_commit": "cedcd6effac98bfe8e821179d5e1271d27380ef8",
+ "generated_at": "2027-01-01T02:35:20+00:00",
+ "source_commit": "182520a7119ffa09bcff89e00c6af48387a805a9",
  "suite": {
   "status": "passed",
   "pytest_exit_code": 0,
@@ -520,7 +520,7 @@
    "module": "fastmcp.cli.install.cursor",
    "path": "fastmcp_slim/fastmcp/cli/install/cursor.py",
    "public": false,
-   "statements": 53,
+   "statements": 54,
    "hit": 0,
    "functions": 5,
    "functions_hit": 0,
@@ -544,7 +544,7 @@
    "module": "fastmcp.cli.install.goose",
    "path": "fastmcp_slim/fastmcp/cli/install/goose.py",
    "public": false,
-   "statements": 37,
+   "statements": 38,
    "hit": 0,
    "functions": 5,
    "functions_hit": 0,
@@ -979,10 +979,10 @@
    "module": "fastmcp.client.mixins.tools",
    "path": "fastmcp_slim/fastmcp/client/mixins/tools.py",
    "public": false,
-   "statements": 99,
-   "hit": 81,
-   "functions": 9,
-   "functions_hit": 9,
+   "statements": 104,
+   "hit": 86,
+   "functions": 10,
+   "functions_hit": 10,
    "symbols": [],
    "tests": 7,
    "test_ids": [
@@ -2722,10 +2722,10 @@
    "module": "fastmcp.server.dependencies",
    "path": "fastmcp_slim/fastmcp/server/dependencies.py",
    "public": true,
-   "statements": 432,
-   "hit": 185,
-   "functions": 67,
-   "functions_hit": 21,
+   "statements": 441,
+   "hit": 199,
+   "functions": 68,
+   "functions_hit": 23,
    "symbols": [
     {
      "name": "CurrentAccessToken",
@@ -3326,8 +3326,8 @@
    "module": "fastmcp.server.mixins.mcp_operations",
    "path": "fastmcp_slim/fastmcp/server/mixins/mcp_operations.py",
    "public": false,
-   "statements": 172,
-   "hit": 92,
+   "statements": 175,
+   "hit": 94,
    "functions": 15,
    "functions_hit": 10,
    "symbols": [],
@@ -3610,21 +3610,21 @@
    "module": "fastmcp.server.providers.openapi.components",
    "path": "fastmcp_slim/fastmcp/server/providers/openapi/components.py",
    "public": true,
-   "statements": 202,
+   "statements": 221,
    "hit": 46,
-   "functions": 24,
+   "functions": 26,
    "functions_hit": 10,
    "symbols": [
     {
      "name": "OpenAPIResource",
      "kind": "class",
-     "statements": 26,
+     "statements": 29,
      "hit": 0
     },
     {
      "name": "OpenAPIResourceTemplate",
      "kind": "class",
-     "statements": 19,
+     "statements": 21,
      "hit": 0
     },
     {
@@ -3644,7 +3644,7 @@
    "module": "fastmcp.server.providers.openapi.provider",
    "path": "fastmcp_slim/fastmcp/server/providers/openapi/provider.py",
    "public": true,
-   "statements": 159,
+   "statements": 161,
    "hit": 58,
    "functions": 18,
    "functions_hit": 9,
@@ -3652,7 +3652,7 @@
     {
      "name": "OpenAPIProvider",
      "kind": "class",
-     "statements": 158,
+     "statements": 160,
      "hit": 57
     }
    ],
@@ -3873,16 +3873,16 @@
    "module": "fastmcp.server.server",
    "path": "fastmcp_slim/fastmcp/server/server.py",
    "public": true,
-   "statements": 691,
-   "hit": 425,
+   "statements": 694,
+   "hit": 426,
    "functions": 94,
    "functions_hit": 64,
    "symbols": [
     {
      "name": "FastMCP",
      "kind": "class",
-     "statements": 608,
-     "hit": 368
+     "statements": 611,
+     "hit": 369
     },
     {
      "name": "create_proxy",
@@ -3959,9 +3959,9 @@
    "module": "fastmcp.server.telemetry",
    "path": "fastmcp_slim/fastmcp/server/telemetry.py",
    "public": false,
-   "statements": 165,
+   "statements": 174,
    "hit": 106,
-   "functions": 11,
+   "functions": 13,
    "functions_hit": 10,
    "symbols": [],
    "tests": 11,
@@ -5159,8 +5159,8 @@
    "module": "fastmcp.utilities.openapi.parser",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/parser.py",
    "public": false,
-   "statements": 355,
-   "hit": 154,
+   "statements": 364,
+   "hit": 155,
    "functions": 16,
    "functions_hit": 14,
    "symbols": [],
